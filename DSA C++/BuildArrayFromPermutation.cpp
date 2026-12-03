@@ -1,3 +1,5 @@
+// https://leetcode.com/problems/build-array-from-permutation/
+
 #include<bits/stdc++.h>
 using namespace std;
 
